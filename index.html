@@ -1,0 +1,295 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CSS Art Gallery</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header class="gallery-header">
+        <div class="header-bg"></div>
+
+        <div class="header-content">
+            <h1>CSS Art Gallery</h1>
+            <p>Interactive Exhibits of Modern Web Design</p>
+            <div class="badge">Created by Syed Ghulam Murtaza and Ali murtaza</div>
+        </div>
+    </header>
+
+    <main class="gallery-grid">
+
+        <article class="exhibit-card" id="exhibit-radius">
+
+            <div class="exhibit-header">
+                <h2>01. The Shape Shifter</h2>
+                <p>property: <code>border-radius</code></p>
+            </div>
+
+            <div class="canvas">
+                <div class="art-piece radius-box"></div>
+            </div>
+
+            <div class="controls">
+                <label>
+                    Top-Left: <span id="val-tl">0%</span>
+                    <input type="range" min="0" max="50" value="0" data-unit="%" data-var="--tl">
+                </label>
+                <label>
+                    Top-Right: <span id="val-tr">0%</span>
+                    <input type="range" min="0" max="50" value="0" data-unit="%" data-var="--tr">
+                </label>
+                <label>
+                    Bottom-Right: <span id="val-br">0%</span>
+                    <input type="range" min="0" max="50" value="0" data-unit="%" data-var="--br">
+                </label>
+                <label>
+                    Bottom-Left: <span id="val-bl">0%</span>
+                    <input type="range" min="0" max="50" value="0" data-unit="%" data-var="--bl">
+                </label>
+            </div>
+        </article>
+
+        <article class="exhibit-card" id="exhibit-shadow">
+            <div class="exhibit-header">
+                <h2>02. The Shadow Realm</h2>
+                <p>property: <code>box-shadow</code></p>
+            </div>
+
+            <div class="canvas">
+                <div class="art-piece shadow-box"></div>
+            </div>
+
+            <div class="controls">
+                <label>
+                    X Offset: <span id="val-x">10px</span>
+                    <input type="range" min="-50" max="50" value="10" data-unit="px" data-var="--x">
+                </label>
+                <label>
+                    Y Offset: <span id="val-y">10px</span>
+                    <input type="range" min="-50" max="50" value="10" data-unit="px" data-var="--y">
+                </label>
+                <label>
+                    Blur: <span id="val-blur">20px</span>
+                    <input type="range" min="0" max="100" value="20" data-unit="px" data-var="--blur">
+                </label>
+                <label>
+                    Color:
+                    <input type="color" value="#6d28d9" data-unit="" data-var="--color">
+                </label>
+            </div>
+        </article>
+
+
+        <article class="exhibit-card" id="exhibit-transform">
+            <div class="exhibit-header">
+                <h2>03. The Perspective Plane</h2>
+                <p>property: <code>transform</code></p>
+            </div>
+            <div class="canvas">
+                <div class="art-piece transform-box">CSS</div>
+            </div>
+            <div class="controls">
+                <label>
+                    Rotate: <span id="val-rot">0deg</span>
+                    <input type="range" min="0" max="360" value="0" data-unit="deg" data-var="--rot">
+                </label>
+                <label>
+                    Scale: <span id="val-scale">1</span>
+                    <input type="range" min="0.1" max="2" step="0.1" value="1" data-unit="" data-var="--scale">
+                </label>
+                <label>
+                    Skew: <span id="val-skew">0deg</span>
+                    <input type="range" min="-45" max="45" value="0" data-unit="deg" data-var="--skew">
+                </label>
+            </div>
+        </article>
+
+        <article class="exhibit-card" id="exhibit-filter">
+            <div class="exhibit-header">
+                <h2>04. The Photo Lab</h2>
+                <p>property: <code>filter</code></p>
+            </div>
+            <div class="canvas">
+                <img src="https://picsum.photos/200" class="art-piece filter-box" alt="Art">
+            </div>
+            <div class="controls">
+                <label>
+                    Grayscale: <span id="val-gray">0%</span>
+                    <input type="range" min="0" max="100" value="0" data-unit="%" data-var="--gray">
+                </label>
+                <label>
+                    Blur: <span id="val-blur">0px</span>
+                    <input type="range" min="0" max="10" value="0" data-unit="px" data-var="--blur">
+                </label>
+                <label>
+                    Sepia: <span id="val-sep">0%</span>
+                    <input type="range" min="0" max="100" value="0" data-unit="%" data-var="--sepia">
+                </label>
+                <label>
+                    Hue Rotate: <span id="val-hue">0deg</span>
+                    <input type="range" min="0" max="360" value="0" data-unit="deg" data-var="--hue">
+                </label>
+            </div>
+        </article>
+
+        <article class="exhibit-card" id="exhibit-text">
+            <div class="exhibit-header">
+                <h2>05. The Neon Sign</h2>
+                <p>property: <code>text-shadow</code></p>
+            </div>
+            <div class="canvas" style="background: #000;">
+                <h1 class="art-piece neon-text">OPEN</h1>
+            </div>
+            <div class="controls">
+                <label>
+                    Glow Spread: <span id="val-spread">10px</span>
+                    <input type="range" min="0" max="50" value="10" data-unit="px" data-var="--spread">
+                </label>
+                <label>
+                    Letter Spacing: <span id="val-space">2px</span>
+                    <input type="range" min="0" max="20" value="2" data-unit="px" data-var="--space">
+                </label>
+                <label>
+                    Color:
+                    <input type="color" value="#ff0055" data-unit="" data-var="--neon">
+                </label>
+            </div>
+        </article>
+
+        <article class="exhibit-card" id="exhibit-blend">
+            <div class="exhibit-header">
+                <h2>06. The Layer Blender</h2>
+                <p>property: <code>mix-blend-mode</code></p>
+            </div>
+
+            <div class="canvas blend-canvas">
+                <div class="art-piece blend-circle"></div>
+            </div>
+
+            <div class="controls">
+                <label>
+                    Blend Mode:
+                    <select data-var="--mode">
+                        <option value="normal">Normal</option>
+                        <option value="multiply">Multiply (Darken)</option>
+                        <option value="screen">Screen (Lighten)</option>
+                        <option value="overlay">Overlay (Contrast)</option>
+                        <option value="difference">Difference (Invert)</option>
+                        <option value="exclusion">Exclusion</option>
+                    </select>
+                </label>
+                <label>
+                    Circle Color:
+                    <input type="color" value="#ff0000" data-unit="" data-var="--color">
+                </label>
+                <label>
+                    Move X: <span id="val-bx">0px</span>
+                    <input type="range" min="-50" max="50" value="0" data-unit="px" data-var="--bx">
+                </label>
+            </div>
+        </article>
+        <article class="exhibit-card" id="exhibit-flex">
+            <div class="exhibit-header">
+                <h2>07. The Flex Commander</h2>
+                <p>property: <code>display: flex</code></p>
+            </div>
+
+            <div class="canvas flex-canvas">
+                <div class="flex-item">1</div>
+                <div class="flex-item">2</div>
+                <div class="flex-item">3</div>
+            </div>
+
+            <div class="controls">
+                <label>
+                    Justify (Horizontal):
+                    <select data-var="--justify">
+                        <option value="flex-start">Start</option>
+                        <option value="center">Center</option>
+                        <option value="flex-end">End</option>
+                        <option value="space-between">Space Between</option>
+                        <option value="space-around">Space Around</option>
+                    </select>
+                </label>
+                <label>
+                    Align (Vertical):
+                    <select data-var="--align">
+                        <option value="center">Center</option>
+                        <option value="flex-start">Top</option>
+                        <option value="flex-end">Bottom</option>
+                        <option value="stretch">Stretch</option>
+                    </select>
+                </label>
+                <label>
+                    Gap: <span id="val-gap">10px</span>
+                    <input type="range" min="0" max="50" value="10" data-unit="px" data-var="--gap">
+                </label>
+            </div>
+        </article>
+
+        <article class="exhibit-card" id="exhibit-gradient">
+            <div class="exhibit-header">
+                <h2>08. The Gradient Horizon</h2>
+                <p>property: <code>background-image</code></p>
+            </div>
+
+            <div class="canvas">
+                <div class="art-piece gradient-box"></div>
+            </div>
+
+            <div class="controls">
+                <label>
+                    Angle: <span id="val-ang">45deg</span>
+                    <input type="range" min="0" max="360" value="45" data-unit="deg" data-var="--angle">
+                </label>
+                <label>
+                    Color 1:
+                    <input type="color" value="#00dbde" data-unit="" data-var="--col1">
+                </label>
+                <label>
+                    Color 2:
+                    <input type="color" value="#fc00ff" data-unit="" data-var="--col2">
+                </label>
+            </div>
+        </article>
+
+        <article class="exhibit-card" id="exhibit-time">
+            <div class="exhibit-header">
+                <h2>09. The Time Machine</h2>
+                <p>property: <code>transition</code></p>
+            </div>
+
+            <div class="canvas">
+                <div class="art-piece time-box">HOVER ME</div>
+            </div>
+
+            <div class="controls">
+                <label>
+                    Duration: <span id="val-dur">0.5s</span>
+                    <input type="range" min="0" max="3" step="0.1" value="0.5" data-unit="s" data-var="--duration">
+                </label>
+                <label>
+                    Timing Function:
+                    <select data-var="--timing">
+                        <option value="linear">Linear (Constant)</option>
+                        <option value="ease">Ease (Smooth)</option>
+                        <option value="ease-in">Ease-In (Slow Start)</option>
+                        <option value="cubic-bezier(0.68, -0.55, 0.27, 1.55)">Bouncy (Bezier)</option>
+                    </select>
+                </label>
+                <label>
+                    Delay: <span id="val-del">0s</span>
+                    <input type="range" min="0" max="2" step="0.1" value="0" data-unit="s" data-var="--delay">
+                </label>
+            </div>
+        </article>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
